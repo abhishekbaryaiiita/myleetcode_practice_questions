@@ -108,4 +108,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1301-number-of-paths-with-max-score](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1301-number-of-paths-with-max-score/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0225-implement-stack-using-queues/) | Easy |
 <!---LeetCode Topics End-->
