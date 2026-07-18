@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0050-powx-n/) | Medium |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
