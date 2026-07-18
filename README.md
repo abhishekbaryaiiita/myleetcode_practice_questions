@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0084-largest-rectangle-in-histogram](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0496-next-greater-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0084-largest-rectangle-in-histogram](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0155-min-stack](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0084-largest-rectangle-in-histogram](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0503-next-greater-element-ii/) | Medium |
