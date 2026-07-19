@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0316-remove-duplicate-letters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0008-string-to-integer-atoi](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0316-remove-duplicate-letters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0155-min-stack](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0316-remove-duplicate-letters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -190,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
+| [0316-remove-duplicate-letters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0503-next-greater-element-ii/) | Medium |
