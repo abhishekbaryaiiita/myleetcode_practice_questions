@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0901-online-stock-span](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0901-online-stock-span/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0155-min-stack](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0901-online-stock-span](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0901-online-stock-span/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0901-online-stock-span](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0901-online-stock-span/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -246,4 +249,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0239-sliding-window-maximum/) | Hard |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->
