@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0877-stone-game](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0877-stone-game/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1260-shift-2d-grid](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1260-shift-2d-grid/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1288-remove-covered-intervals/) | Medium |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0050-powx-n/) | Medium |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0877-stone-game](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0877-stone-game/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
+| [0877-stone-game](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0877-stone-game/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
@@ -295,4 +298,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
+| [0877-stone-game](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0877-stone-game/) | Medium |
 <!---LeetCode Topics End-->
