@@ -1,0 +1,20 @@
+class Solution {
+public:
+      int product_digit(int x){
+        int pro =1;
+        while(x>0){
+            pro*=(x%10);
+            x/=10;
+        }
+        return pro;
+      }
+   
+    int smallestNumber(int n, int t) {
+        while(true){
+            if(product_digit(n)%t == 0){
+                return n;
+            }
+            n++;
+        }
+    }
+};
