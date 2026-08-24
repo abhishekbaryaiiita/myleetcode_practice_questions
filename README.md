@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1563-stone-game-v](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1563-stone-game-v/) | Hard |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
+| [1872-stone-game-viii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1872-stone-game-viii/) | Hard |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2029-stone-game-ix](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2029-stone-game-ix/) | Medium |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1140-stone-game-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1140-stone-game-ii/) | Medium |
+| [1872-stone-game-viii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1872-stone-game-viii/) | Hard |
 | [3312-sorted-gcd-pair-queries](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1563-stone-game-v/) | Hard |
+| [1872-stone-game-viii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1872-stone-game-viii/) | Hard |
 | [1927-sum-game](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1927-sum-game/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2029-stone-game-ix](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2029-stone-game-ix/) | Medium |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1563-stone-game-v/) | Hard |
+| [1872-stone-game-viii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1872-stone-game-viii/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
@@ -364,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1563-stone-game-v/) | Hard |
+| [1872-stone-game-viii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1872-stone-game-viii/) | Hard |
 | [1927-sum-game](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1927-sum-game/) | Medium |
 | [2029-stone-game-ix](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2029-stone-game-ix/) | Medium |
 ## Minimax
@@ -372,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1510-stone-game-iv/) | Hard |
+| [1872-stone-game-viii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1872-stone-game-viii/) | Hard |
 | [2029-stone-game-ix](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2029-stone-game-ix/) | Medium |
 ## Zero-Sum Game
 | Problem Name | Difficulty |
@@ -379,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1510-stone-game-iv/) | Hard |
+| [1872-stone-game-viii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1872-stone-game-viii/) | Hard |
 | [2029-stone-game-ix](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2029-stone-game-ix/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
