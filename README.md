@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1563-stone-game-v/) | Hard |
 | [1872-stone-game-viii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1872-stone-game-viii/) | Hard |
+| [1922-count-good-numbers](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1922-count-good-numbers/) | Medium |
 | [1927-sum-game](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1927-sum-game/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2029-stone-game-ix](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2029-stone-game-ix/) | Medium |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0050-powx-n](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0050-powx-n/) | Medium |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
+| [1922-count-good-numbers](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1922-count-good-numbers/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
