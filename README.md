@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0138-copy-list-with-random-pointer](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/master/0138-copy-list-with-random-pointer) |
+| [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
