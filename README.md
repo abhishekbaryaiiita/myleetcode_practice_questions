@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0008-string-to-integer-atoi](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0115-distinct-subsequences](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0115-distinct-subsequences/) | Hard |
 | [0316-remove-duplicate-letters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
+| [0115-distinct-subsequences](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0115-distinct-subsequences/) | Hard |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0877-stone-game](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0877-stone-game/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
