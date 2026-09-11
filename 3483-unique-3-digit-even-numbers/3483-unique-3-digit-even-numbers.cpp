@@ -2,13 +2,11 @@ class Solution {
 public:
     int totalNumbers(vector<int>& digits) {
         vector<int> freq(10, 0);
-
         for (int d : digits) {
             freq[d]++;
         }
-
-        set<int> st;
-
+        
+        set<int> st;        
         for (int a = 1; a <= 9; a++) {
             for (int b = 0; b <= 9; b++) {
                 for (int c = 0; c <= 8; c += 2) {
