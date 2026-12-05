@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0078-subsets](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
@@ -477,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -557,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0022-generate-parentheses/) | Medium |
+| [0078-subsets](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1096-brace-expansion-ii/) | Hard |
