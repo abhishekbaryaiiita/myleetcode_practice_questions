@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1406-stone-game-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1406-stone-game-iii/) | Hard |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1563-stone-game-v](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1563-stone-game-v/) | Hard |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -470,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
+| [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
