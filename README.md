@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0115-distinct-subsequences](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0115-distinct-subsequences/) | Hard |
+| [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0316-remove-duplicate-letters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0316-remove-duplicate-letters/) | Medium |
@@ -399,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0115-distinct-subsequences](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0115-distinct-subsequences/) | Hard |
+| [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0216-combination-sum-iii/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1096-brace-expansion-ii/) | Hard |
