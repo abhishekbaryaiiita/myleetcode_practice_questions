@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0078-subsets](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0079-word-search/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0079-word-search](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0079-word-search/) | Medium |
 | [0115-distinct-subsequences](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0115-distinct-subsequences/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0079-word-search/) | Medium |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0835-image-overlap](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0835-image-overlap/) | Medium |
 | [1260-shift-2d-grid](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1260-shift-2d-grid/) | Easy |
@@ -379,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0079-word-search/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -571,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0216-combination-sum-iii/) | Medium |
