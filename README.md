@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0139-word-break/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0282-expression-add-operators](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0282-expression-add-operators/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0316-remove-duplicate-letters](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0316-remove-duplicate-letters/) | Medium |
 | [0402-remove-k-digits](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0402-remove-k-digits/) | Medium |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0050-powx-n](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0050-powx-n/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0282-expression-add-operators](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0282-expression-add-operators/) | Hard |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0836-rectangle-overlap](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0836-rectangle-overlap/) | Easy |
@@ -589,6 +591,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0216-combination-sum-iii/) | Medium |
+| [0282-expression-add-operators](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0282-expression-add-operators/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1096-brace-expansion-ii/) | Hard |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
