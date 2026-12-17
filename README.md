@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0037-sudoku-solver](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0138-copy-list-with-random-pointer](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0139-word-break/) | Medium |
 | [0496-next-greater-element-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0496-next-greater-element-i/) | Easy |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
@@ -372,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0079-word-search](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0079-word-search/) | Medium |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0835-image-overlap](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0835-image-overlap/) | Medium |
@@ -577,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0022-generate-parentheses/) | Medium |
+| [0037-sudoku-solver](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0051-n-queens/) | Hard |
@@ -641,6 +645,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0051-n-queens](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0051-n-queens/) | Hard |
 ## Trie
 | Problem Name | Difficulty |
@@ -650,4 +655,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0139-word-break/) | Medium |
+## Dancing Links
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0037-sudoku-solver](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0037-sudoku-solver/) | Hard |
 <!---LeetCode Topics End-->
