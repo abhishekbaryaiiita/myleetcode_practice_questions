@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
 | [0139-word-break](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0139-word-break/) | Medium |
+| [0198-house-robber](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0198-house-robber/) | Medium |
 | [0216-combination-sum-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0216-combination-sum-iii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0115-distinct-subsequences/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0139-word-break/) | Medium |
+| [0198-house-robber](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0198-house-robber/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0678-valid-parenthesis-string/) | Medium |
