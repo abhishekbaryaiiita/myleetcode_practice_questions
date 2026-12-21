@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0051-n-queens](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0051-n-queens/) | Hard |
 | [0063-unique-paths-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0063-unique-paths-ii/) | Medium |
+| [0064-minimum-path-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0078-subsets](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0079-word-search/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0037-sudoku-solver/) | Hard |
 | [0063-unique-paths-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0063-unique-paths-ii/) | Medium |
+| [0064-minimum-path-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0079-word-search](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0079-word-search/) | Medium |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0835-image-overlap](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0835-image-overlap/) | Medium |
@@ -420,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0062-unique-paths](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0062-unique-paths/) | Medium |
 | [0063-unique-paths-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0063-unique-paths-ii/) | Medium |
+| [0064-minimum-path-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0070-climbing-stairs/) | Easy |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0115-distinct-subsequences](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0115-distinct-subsequences/) | Hard |
