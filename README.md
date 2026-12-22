@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0090-subsets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0090-subsets-ii/) | Medium |
+| [0120-triangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0120-triangle/) | Medium |
 | [0139-word-break](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0213-house-robber-ii/) | Medium |
@@ -426,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0070-climbing-stairs/) | Easy |
 | [0085-maximal-rectangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0115-distinct-subsequences](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0115-distinct-subsequences/) | Hard |
+| [0120-triangle](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0120-triangle/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0198-house-robber/) | Medium |
