@@ -25,7 +25,25 @@ bool f(int i,vector<int>&a,int target,int n ,int x,vector<vector<int>>&dp){
         }
         int target = sum/2;
         if(sum%2 !=0)return false;
-        vector<vector<int>>dp(n,vector<int>(target+1,-1));
-       return f(0,a,target,n,0,dp);
+        vector<vector<bool>>dp(n+1,vector<bool>(target+1,false));
+    //    return f(0,a,target,n,0,dp);
+        for(int i=0;i<=n;i++){
+            dp[i][target] = true;
+        }
+
+        for(int i =n-1;i>=0;i--){
+            for(int x = target-1; x >=0;x--){
+                bool pick = false;
+
+                if(x+ a[i] <= target){
+                    pick = dp[i+1][x+a[i]];
+                }
+
+                bool chhod = dp[i+1][x];
+
+                dp[i][x] = pick || chhod;
+            }
+        }
+          return dp[0][0];
     }
 };
