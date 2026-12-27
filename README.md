@@ -281,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -555,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
