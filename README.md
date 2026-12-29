@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3525-find-x-value-of-array-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3525-find-x-value-of-array-ii/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3310-remove-methods-from-project/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 ## Dynamic Programming
@@ -465,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3524-find-x-value-of-array-i/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -540,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -710,4 +714,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0455-assign-cookies/) | Easy |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
