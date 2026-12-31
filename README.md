@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0213-house-robber-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0216-combination-sum-iii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0322-coin-change](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0455-assign-cookies](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0455-assign-cookies/) | Easy |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0322-coin-change](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0322-coin-change/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1096-brace-expansion-ii/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0213-house-robber-ii/) | Medium |
 | [0241-different-ways-to-add-parentheses](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0322-coin-change](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0486-predict-the-winner](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0486-predict-the-winner/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -709,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
@@ -726,4 +730,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
