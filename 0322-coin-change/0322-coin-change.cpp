@@ -17,24 +17,25 @@ if(dp[i][k] != -1) return dp[i][k];
  }
     int coinChange(vector<int>& c, int k) {
         int n = c.size();
-        vector<vector<int>>dp(n,vector<int>(k+1,-1));
+       vector<int>prev(k+1,0),curr(k+1,0);
       for(int T = 0 ; T<= k;T++){
-        if(T%c[0] == 0) dp[0][T] = T/c[0];
-        else dp[0][T] = 1e9;
+        if(T%c[0] == 0) prev[T] = T/c[0];
+        else prev[T] = 1e9;
       }
       for(int i=1;i <n;i++){
         for(int T =0;T<=k;T++){
-              int notTake = 0+dp[i-1][T];
+              int notTake = 0+prev[T];
      int take = INT_MAX;
      if(c[i] <= T){
-        take = 1 + dp[i][T-c[i]];
+        take = 1 + curr[T-c[i]];
      }
-        dp[i][T] = min(take,notTake);
+        curr[T] = min(take,notTake);
         }
+        prev = curr ;
       }
 
 
-       int ans= dp[n-1][k];
+       int ans= prev[k];
        if(ans >= 1e9)return -1;
        return ans;
     }
