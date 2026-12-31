@@ -19,27 +19,28 @@ int f(int i, vector<int>&a,int T,vector<vector<int>>dp){
 }
     int change(int t, vector<int>& a) {
         int n = a.size();
-        vector<vector<unsigned long long>>dp(n,vector<unsigned long long>(t+1,0));
+        vector<int>prev(t+1,0),curr(t+1,0);
         // return f(n-1,a,t,dp);
         //base case;
         for(int T =0;T<=t;T++){
             if(T %a[0] == 0){
-                dp[0][T] =1;
+                prev[T] =1;
             }
         }
         for(int i=0;i<n;i++){
-            dp[i][0] =1;
+            curr[0] =1;
         }
        for(int i=1;i<n;i++){
         for(int T =1;T<=t;T++){
-            unsigned long long notTake = dp[i-1][T];
+            unsigned long long notTake = prev[T];
             unsigned long long take =0;
             if(a[i]<= T){
-                take = dp[i][T-a[i]];
+                take = curr[T-a[i]];
             }
-            dp[i][T] = notTake+take;
+            curr[T] = notTake+take;
         }
+        prev =curr;
        }
-        return dp[n-1][t];
+        return prev[t];
     }
 };
