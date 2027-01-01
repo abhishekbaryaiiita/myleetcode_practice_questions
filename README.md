@@ -362,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0278-first-bad-version/) | Easy |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -744,4 +745,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0322-coin-change](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0518-coin-change-ii/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/abhishekbaryaiiita/myleetcode_practice_questions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
